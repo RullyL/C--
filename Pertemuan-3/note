@@ -1,0 +1,10 @@
+Percabangan -> If Else , Switch
+Statement yang menentukan arah jalan Program
+
+    Logika kondisi true/false
+        operator pembanding (== != > < >= <=)
+        operator logika (&& ||)
+    
+    Tunggal If Else
+    Ganda If Else If 
+    Sarang(nested) If IF Else

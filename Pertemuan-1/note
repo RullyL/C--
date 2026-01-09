@@ -1,0 +1,37 @@
+g++ helloWorld.cpp -o helloWorld.exe => Compile
+.helloWorld.exe => Running
+
+-------------------------------------------
+
+Buka AI
+ctrl alt b
+AI Off
+--------------------------------------------
+
+++ Increment => Di loop
+-- Decrement => Di loop
+
+
+Program(Properties & Capabilities) 
+    -Instruksi Program
+    -Menyelesaikkan masalah dengan algortima
+
+--------------------------------------------
+
+Type Data
+-Numerik
+    Short(Sedikit), Integer(Banyak), 
+    Float(Ada koma = Short nya decimal), 
+    Double(Ada koma), Long(Banyak ++) => Angka
+-Non Numerik
+    Char(Cuma satu 'a') bisa juga = 65 - 90 => A - Z , 
+    String(Banyak kata "Ada")
+
+---------------------------------------------
+
+Variable
+    Penampung / kotak yang menyimpan Nilai
+    -Definisi (Semua) => Int umur = 19;
+    -Deklarasi => String nama;
+    -Inisialisasi => Nama = "Fulan";
+
